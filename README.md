@@ -64,54 +64,54 @@ The global **Customer Relationship Management (CRM)** and **Master Data Manageme
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that turns any SQL database into a smart spreadsheet and collaborative customer/vendor directory with REST/GraphQL APIs.
 
-- **[Twenty](https://github.com/twentyhq/twenty)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
+- **[Twenty](https://github.com/twentyhq/twenty)** [![GitHub_Stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
   Modern, community-driven open-source Salesforce alternative featuring a clean, extensible People and Companies directory, custom object relations, Kanban boards, and GraphQL/REST APIs.
 
-- **[Odoo (Contacts, CRM, Purchase & Accounting)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Contacts, CRM, Purchase & Accounting)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting every customer, vendor, partner, and employee into a single deduplicated `res.partner` directory shared across CRM, Purchasing, and Invoicing.
 
-- **[ERPNext (Frappe Customer & Supplier Master)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Customer & Supplier Master)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP providing unified Customer, Supplier, Contact, and Address master doctypes with multi-currency accounts, GSTIN/VAT validation, and portal logins.
 
-- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   Open-source customer engagement suite with a unified contact & company directory, omnichannel conversation histories, custom attributes, and CRM integrations.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Real-time headless data platform and no-code Data Studio for building custom customer, supplier, and partner master directories over any SQL database.
 
-- **[Budibase](https://github.com/budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/budibase/budibase?style=social&color=white)](https://github.com/budibase/budibase/stargazers)  
+- **[Budibase](https://github.com/budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/budibase/budibase?style=social&color=white)](https://github.com/budibase/budibase/stargazers)  
   Open-source low-code platform for rapidly building internal customer/vendor portals, approval workflows, and admin directories.
 
-- **[Monica](https://github.com/monicahq/monica)** [![GitHub stars](https://img.shields.io/github/stars/monicahq/monica?style=social&color=white)](https://github.com/monicahq/monica/stargazers)  
+- **[Monica](https://github.com/monicahq/monica)** [![GitHub_Stars](https://img.shields.io/github/stars/monicahq/monica?style=social&color=white)](https://github.com/monicahq/monica/stargazers)  
   Open-source personal and professional relationship management system engineered for tracking contact notes, reminders, family/org ties, and interaction logs privately.
 
-- **[Krayin CRM](https://github.com/krayin/laravel-crm)** [![GitHub stars](https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white)](https://github.com/krayin/laravel-crm/stargazers)  
+- **[Krayin CRM](https://github.com/krayin/laravel-crm)** [![GitHub_Stars](https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white)](https://github.com/krayin/laravel-crm/stargazers)  
   Open-source CRM built on Laravel and Vue.js tailored for SMBs to manage organizations, person contacts, email threads, and product/supplier catalogs.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Open-source invoicing and billing suite featuring structured Client and Vendor directories, multi-contact records, tax IDs, and white-label portal access.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software featuring dedicated Customer and Vendor directories with multi-currency balances, tax numbers, and transaction ledgers.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Lightweight, modular open-source ERP/CRM organizing prospects, customers, and suppliers (`Third Parties`) with credit limits, bank IBANs, and commercial histories.
 
-- **[SuiteCRM](https://github.com/salesagility/SuiteCRM)** [![GitHub stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
+- **[SuiteCRM](https://github.com/salesagility/SuiteCRM)** [![GitHub_Stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
   Mature, enterprise-grade open-source CRM platform offering full account, contact, target, and supplier relationship management with granular role-based access control.
 
-- **[Pimcore](https://github.com/pimcore/pimcore)** [![GitHub stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers)  
+- **[Pimcore](https://github.com/pimcore/pimcore)** [![GitHub_Stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers)  
   Enterprise open-source Master Data Management (MDM) and Customer Data Platform unifying multi-domain customer, vendor, and product directories with data quality rules.
 
-- **[EspoCRM](https://github.com/espocrm/espocrm)** [![GitHub stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
+- **[EspoCRM](https://github.com/espocrm/espocrm)** [![GitHub_Stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
   Fast, lightweight open-source CRM web application featuring custom entity/layout builders, relationship mapping, BPM workflows, and REST APIs.
 
-- **[Nextcloud Contacts](https://github.com/nextcloud/contacts)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/contacts?style=social&color=white)](https://github.com/nextcloud/contacts/stargazers)  
+- **[Nextcloud Contacts](https://github.com/nextcloud/contacts)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/contacts?style=social&color=white)](https://github.com/nextcloud/contacts/stargazers)  
   Self-hosted CardDAV contact and address book manager providing multi-user shared directories, vCard sync across mobile/desktop devices, and group permissions.
 
 ---
