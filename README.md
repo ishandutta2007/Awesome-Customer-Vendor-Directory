@@ -1,46 +1,51 @@
-# Awesome-Customer-Vendor-Directory
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Customer & Vendor Directory Banner" width="100%" />
+</p>
 
-## Top Customer & Vendor Directory Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discor" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Customer-Vendor-Directory/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Customer-Vendor-Directory?style=flat-square" alt="License" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 📇 Awesome Customer & Vendor Directory
 
+## 🌐 Top Customer & Vendor Directory Ecosystem (CRM, ERP Party Ledgers & MDM)
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Unified Contact & Account Directories, Customer & Supplier Master Records, Tax/Bank Metadata Management, CRM Relationship Tracking & ERP Party Ledgers*  
+*Focused on Unified Contact & Account Directories, Customer & Supplier Master Records, Tax/Bank Metadata Management (GSTIN, VAT, TIN/EIN, W-9), CRM Relationship Tracking & ERP Party Ledgers*  
 
 **Last updated: December 2026**
 
-
-
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Customer & Vendor Directories**. These tools centralize client and supplier profiles, tax registration identifiers (GSTIN, VAT, TIN/EIN, W-9), bank payout details, multi-contact hierarchies, communication histories, and credit/payment terms across sales, procurement, and accounting workflows.
 
-
-
-**Examples** include Xero Contacts Management, HubSpot CRM, Salesforce, Pipedrive, Zoho CRM, Copper, Intuit QuickBooks Online, FreshBooks, Keap, and Insightly (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for modern self-hosted CRMs & contact directories (`Twenty`, `EspoCRM`, `SuiteCRM`, `Krayin CRM`, `Monica`), unified ERP customer & supplier master ledgers (`ERPNext`, `Odoo`, `Dolibarr`, `Akaunting`, `Invoice Ninja`), CardDAV & self-hosted address books (`Nextcloud Contacts`, `Baïkal`, `Radicale`), and entity deduplication & master data management (`Splink`, `Zingg`, `Pimcore`) — ideal for RevOps, procurement teams, accountants, and developers building sovereign contact and party directories.
-
-
+**Open-source emphasis**: Includes leading self-hosted CRMs & contact directories (`Twenty`, `EspoCRM`, `SuiteCRM`, `Krayin CRM`, `Monica`), unified ERP customer & supplier master ledgers (`ERPNext`, `Odoo`, `Dolibarr`, `Akaunting`, `Invoice Ninja`), no-code/headless data directories (`NocoDB`, `Directus`, `Budibase`), customer engagement (`Chatwoot`), CardDAV address books (`Nextcloud Contacts`), and enterprise MDM (`Pimcore`) — ideal for RevOps, procurement teams, accountants, and developers building sovereign contact and party directories.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **Customer Relationship Management (CRM)** and **Master Data Management (MDM)** sector is valued at roughly **$85B–$126B** (CRM) and **$21B–$32B** (MDM) in 2026, driven by cloud migration, AI-assisted data hygiene, and compliance-grade party ledgers. The market is **moderately fragmented with a concentrated top tier** — the top 10 CRM vendors (led by Salesforce, Intuit, HubSpot, and Zoho) command nearly **60%** of total market share, while the remaining **40%** and the MDM/ERP landscape remain highly fragmented across specialized vertical and open-source providers.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Paid Tier | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,160 +60,94 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Insightly](https://insightly.com)** | Modern CRM and relationship-linking platform mapping multi-entity connections across customers, vendors, partners, and post-sale delivery projects. | **$29/user/month** (Plus, billed annually) | **Free Trial Only:** 14 days on Plus/Professional tiers (no credit card upfront; free plan discontinued). | **~$37M** est. ARR ($38M total VC funding) |
 | **[FreshBooks](https://freshbooks.com)** | Client and vendor management workspace tailored for service businesses to track client contacts, vendor bills, recurring retainers, and payment histories. | **$23/month** (Lite, monthly; ~$20.70/mo annual) | **Free Trial Only:** 30 days full access (no credit card upfront; no permanent free tier). | **$1B+** Series E valuation (private, est. tens of millions ARR) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source Airtable alternative that turns any SQL database into a smart spreadsheet and collaborative customer/vendor directory with REST/GraphQL APIs.
 
-
-- **[Twenty](https://github.com)**  
-
+- **[Twenty](https://github.com/twentyhq/twenty)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
   Modern, community-driven open-source Salesforce alternative featuring a clean, extensible People and Companies directory, custom object relations, Kanban boards, and GraphQL/REST APIs.
 
-
-
-- **[ERPNext (Frappe Customer & Supplier Master)](https://github.com)**  
-
-  Full-featured open-source ERP providing unified Customer, Supplier, Contact, and Address master doctypes with multi-currency accounts, GSTIN/VAT validation, and portal logins.
-
-
-
-- **[Odoo (Contacts, CRM, Purchase & Accounting)](https://github.com)**  
-
+- **[Odoo (Contacts, CRM, Purchase & Accounting)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting every customer, vendor, partner, and employee into a single deduplicated `res.partner` directory shared across CRM, Purchasing, and Invoicing.
 
+- **[ERPNext (Frappe Customer & Supplier Master)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP providing unified Customer, Supplier, Contact, and Address master doctypes with multi-currency accounts, GSTIN/VAT validation, and portal logins.
 
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+  Open-source customer engagement suite with a unified contact & company directory, omnichannel conversation histories, custom attributes, and CRM integrations.
 
-- **[EspoCRM](https://github.com)**  
+- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+  Real-time headless data platform and no-code Data Studio for building custom customer, supplier, and partner master directories over any SQL database.
 
-  Fast, lightweight open-source CRM web application featuring custom entity/layout builders, relationship mapping, BPM workflows, and REST APIs.
+- **[Budibase](https://github.com/budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/budibase/budibase?style=social&color=white)](https://github.com/budibase/budibase/stargazers)  
+  Open-source low-code platform for rapidly building internal customer/vendor portals, approval workflows, and admin directories.
 
-
-
-- **[SuiteCRM](https://github.com)**  
-
-  Mature, enterprise-grade open-source CRM platform offering full account, contact, target, and supplier relationship management with granular role-based access control.
-
-
-
-- **[Invoice Ninja](https://github.com)**  
-
-  Open-source invoicing and billing suite featuring structured Client and Vendor directories, multi-contact records, tax IDs, and white-label portal access.
-
-
-
-- **[Dolibarr ERP & CRM](https://github.com)**  
-
-  Lightweight, modular open-source ERP/CRM organizing prospects, customers, and suppliers (`Third Parties`) with credit limits, bank IBANs, and commercial histories.
-
-
-
-- **[Akaunting](https://github.com)**  
-
-  Free, open-source online accounting software featuring dedicated Customer and Vendor directories with multi-currency balances, tax numbers, and transaction ledgers.
-
-
-
-- **[Krayin CRM](https://github.com)**  
-
-  Open-source CRM built on Laravel and Vue.js tailored for SMBs to manage organizations, person contacts, email threads, and product/supplier catalogs.
-
-
-
-- **[Monica](https://github.com)**  
-
+- **[Monica](https://github.com/monicahq/monica)** [![GitHub stars](https://img.shields.io/github/stars/monicahq/monica?style=social&color=white)](https://github.com/monicahq/monica/stargazers)  
   Open-source personal and professional relationship management system engineered for tracking contact notes, reminders, family/org ties, and interaction logs privately.
 
+- **[Krayin CRM](https://github.com/krayin/laravel-crm)** [![GitHub stars](https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white)](https://github.com/krayin/laravel-crm/stargazers)  
+  Open-source CRM built on Laravel and Vue.js tailored for SMBs to manage organizations, person contacts, email threads, and product/supplier catalogs.
 
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  Open-source invoicing and billing suite featuring structured Client and Vendor directories, multi-contact records, tax IDs, and white-label portal access.
 
-- **[Nextcloud Contacts](https://github.com)**  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software featuring dedicated Customer and Vendor directories with multi-currency balances, tax numbers, and transaction ledgers.
 
-  Self-hosted CardDAV contact and address book manager providing multi-user shared directories, vCard sync across mobile/desktop devices, and group permissions.
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+  Lightweight, modular open-source ERP/CRM organizing prospects, customers, and suppliers (`Third Parties`) with credit limits, bank IBANs, and commercial histories.
 
+- **[SuiteCRM](https://github.com/salesagility/SuiteCRM)** [![GitHub stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
+  Mature, enterprise-grade open-source CRM platform offering full account, contact, target, and supplier relationship management with granular role-based access control.
 
-
-- **[Pimcore](https://github.com)**  
-
+- **[Pimcore](https://github.com/pimcore/pimcore)** [![GitHub stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers)  
   Enterprise open-source Master Data Management (MDM) and Customer Data Platform unifying multi-domain customer, vendor, and product directories with data quality rules.
 
+- **[EspoCRM](https://github.com/espocrm/espocrm)** [![GitHub stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
+  Fast, lightweight open-source CRM web application featuring custom entity/layout builders, relationship mapping, BPM workflows, and REST APIs.
 
-
-- **[Splink (UK Ministry of Justice)](https://github.com)** & **[dedupe](https://github.com)**  
-
-  Open-source probabilistic record-linkage and machine-learning deduplication libraries for merging duplicate customer and vendor records across messy databases.
-
-
-
-- **[NocoDB](https://github.com)** & **[Baserow](https://github.com)**  
-
-  Open-source no-code relational database workspaces ideal for building custom approved-vendor lists (AVLs), partner directories, and client onboarding trackers.
-
-
-
-- **[Radicale](https://github.com)** & **[Baïkal](https://github.com)**  
-
-  Lightweight, open-source CardDAV and CalDAV servers enabling standards-based contact directory synchronization across macOS, iOS, Android, and Thunderbird.
-
-
-
-- **[CiviCRM](https://github.com)**  
-
-  Open-source constituent, member, and vendor directory platform widely used by nonprofits, associations, and civic organizations.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[OpenSanctions / yente](https://github.com)** for screening new vendors and B2B customers against global sanctions, PEP, and compliance watchlists.
-
-- **[libpostal](https://github.com)** for fast statistical NLP parsing and standardization of international street addresses in customer/vendor directories.
-
-- **[ibantools](https://github.com)** for validating vendor bank IBAN and BIC/SWIFT codes prior to saving supplier payout profiles.
-
-- **[RudderStack (`rudder-server`)](https://github.com)** for synchronizing unified customer traits across CRMs, billing tools, and data warehouses.
-
-- Many community **ERP + VIES / GSTIN / EIN** validation webhooks for verifying supplier and customer tax registration numbers on onboarding.
-
-
-
-**Frameworks for building custom systems**: Combine **Odoo / ERPNext** (unified customer & vendor master ledger), **Twenty / EspoCRM** (sales & relationship CRM), **Splink / dedupe** (automated record deduplication), **OpenSanctions yente** (vendor compliance screening), and **Nextcloud Contacts** (CardDAV mobile sync) for a sovereign Customer & Vendor Directory stack.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- Customer and vendor directories store sensitive PII, tax registration IDs (GSTIN, VAT, TIN/SSN), and bank payout coordinates; deployments must enforce maker-checker approvals on vendor bank changes (to prevent business email compromise / payment fraud), encryption at rest, RBAC, and regional privacy compliance (GDPR, CCPA/CPRA, India's DPDP Act).
-
-- Self-hosted open-source CRM and ERP directories require TLS encryption, SSO/MFA authentication, and automated encrypted backups.
-
-
+- **[Nextcloud Contacts](https://github.com/nextcloud/contacts)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/contacts?style=social&color=white)](https://github.com/nextcloud/contacts/stargazers)  
+  Self-hosted CardDAV contact and address book manager providing multi-user shared directories, vCard sync across mobile/desktop devices, and group permissions.
 
 ---
 
+## 🤝 How to Contribute
 
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Customer and vendor directories store sensitive PII, tax registration IDs (GSTIN, VAT, TIN/SSN), and bank payout coordinates; deployments must enforce maker-checker approvals on vendor bank changes (to prevent business email compromise / payment fraud), encryption at rest, RBAC, and regional privacy compliance (GDPR, CCPA/CPRA, India's DPDP Act).
+- Self-hosted open-source CRM and ERP directories require TLS encryption, SSO/MFA authentication, and automated encrypted backups.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Customer-Vendor-Directory&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Customer-Vendor-Directory&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Customer & Vendor Directory**! 🙏  
+If you found this curated directory helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your RevOps, procurement, accounting, or engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 **Made for RevOps teams, procurement managers, accountants, and full-stack developers.**
