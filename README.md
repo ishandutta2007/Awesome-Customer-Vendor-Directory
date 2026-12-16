@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Contacts Management](https://xero.com)**  
-
-  Unified cloud accounting contact directory consolidating customer and supplier profiles, tax numbers, bank account details, default payment terms, and transaction histories.
-
-
-
-- **[HubSpot CRM](https://hubspot.com)**  
-
-  Connected Smart CRM centralizing company and contact records, deal associations, email/call activity timelines, and automated firmographic enrichment.
-
-
-
-- **[Salesforce Sales Cloud](https://salesforce.com)**  
-
-  Enterprise CRM platform managing complex B2B account hierarchies, partner/vendor directories, custom object relationships, and Einstein AI data hygiene.
-
-
-
-- **[Intuit QuickBooks Online](https://intuit.com)**  
-
-  Small-business cloud accounting suite featuring structured Customer and Vendor centers with 1099 contractor tracking, tax exemptions, and statement histories.
-
-
-
-- **[Zoho CRM & Zoho Books](https://zoho.com)**  
-
-  Integrated customer and vendor directory synchronizing sales leads, multi-currency supplier records, GST/VAT registration details, and portal access.
-
-
-
-- **[Pipedrive](https://pipedrive.com)**  
-
-  Visual sales CRM and contact management platform offering Smart Contact Data enrichment, organization hierarchies, custom fields, and duplicate merging.
-
-
-
-- **[FreshBooks](https://freshbooks.com)**  
-
-  Client and vendor management workspace tailored for service businesses to track client contacts, vendor bills, recurring retainers, and payment histories.
-
-
-
-- **[Copper](https://copper.com)**  
-
-  Google Workspace-native CRM that automatically captures and organizes customer, partner, and vendor contacts directly from Gmail and Google Calendar interactions.
-
-
-
-- **[Keap](https://keap.com)**  
-
-  All-in-one small-business CRM, contact directory, and lifecycle automation platform combining tagged client profiles with invoicing and appointment booking.
-
-
-
-- **[Insightly](https://insightly.com)**  
-
-  Modern CRM and relationship-linking platform mapping multi-entity connections across customers, vendors, partners, and post-sale delivery projects.
+| Product | Description | Starting Paid Tier | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Salesforce Sales Cloud](https://salesforce.com)** | Enterprise CRM platform managing complex B2B account hierarchies, partner/vendor directories, custom object relationships, and Einstein AI data hygiene. | **$25/user/month** (Starter Suite) | **Free Suite ($0):** Up to 2 users. **Free Trial:** 30 days on paid tiers (no credit card; trial data wiped if not upgraded). | **~$41B–$45B** TTM revenue (~$130B–$135B market cap) |
+| **[Intuit QuickBooks Online](https://intuit.com)** | Small-business cloud accounting suite featuring structured Customer and Vendor centers with 1099 contractor tracking, tax exemptions, and statement histories. | **$20/month** (Solopreneur); **$38/month** (Simple Start) | **Free / Lite ($0):** Up to 2 invoices/month & 1 bank feed. **Free Trial:** 30 days on standard tiers (card required; auto-converts). | **~$21.45B** annual revenue (~$150B–$180B+ market cap) |
+| **[HubSpot CRM](https://hubspot.com)** | Connected Smart CRM centralizing company and contact records, deal associations, email/call activity timelines, and automated firmographic enrichment. | **$20/seat/month** (Starter, billed annually) | **Free Forever ($0):** Max 2 active users, up to 1,000 contacts, 2,000 email sends/month (with HubSpot branding), 10 dashboards. | **~$3.59B** TTM revenue (2025: $3.13B) |
+| **[Xero Contacts Management](https://xero.com)** | Unified cloud accounting contact directory consolidating customer and supplier profiles, tax numbers, bank account details, default payment terms, and transaction histories. | **$25–$27/month** (Early / Ignite plan) | **Free Trial Only:** 30 days full access (no credit card upfront; becomes read-only after 30 days). | **~$1.9B** annual revenue (~$9B+ market cap) |
+| **[Zoho CRM & Zoho Books](https://zoho.com)** | Integrated customer and vendor directory synchronizing sales leads, multi-currency supplier records, GST/VAT registration details, and portal access. | **$14/user/month** (CRM Standard, annual); **$15/org/month** (Books Standard, annual) | **Free Forever ($0):** CRM: up to 3 users, 5,000 records, 1 GB storage. Books: 1 user + 1 accountant, <$50K/yr revenue, 1,000 invoices/yr. | **~$1.5B** annual revenue (est. $12.5B–$14B+ private valuation) |
+| **[Pipedrive](https://pipedrive.com)** | Visual sales CRM and contact management platform offering Smart Contact Data enrichment, organization hierarchies, custom fields, and duplicate merging. | **$14/user/month** (Lite, billed annually; $24 monthly) | **Free Trial Only:** 14 days (no credit card upfront; no permanent free tier). | **~$200M+** est. ARR ($1.5B acquisition valuation) |
+| **[Keap](https://keap.com)** | All-in-one small-business CRM, contact directory, and lifecycle automation platform combining tagged client profiles with invoicing and appointment booking. | **$320/month** or **$3,195/year** (includes 2 users) | **Free Trial Only:** 14 days (no credit card; capped at ~25 emails, payments & SMS/calling locked). | **~$85M–$99M** ARR ($80M acquisition by Thryv in 2024) |
+| **[Copper](https://copper.com)** | Google Workspace-native CRM that automatically captures and organizes customer, partner, and vendor contacts directly from Gmail and Google Calendar interactions. | **$23/user/month** (Basic, billed annually; $29 monthly) | **Free Trial Only:** 14 days via Google Workspace (no credit card upfront; no permanent free tier). | **~$40M+** est. ARR ($2B–$3B peak private valuation) |
+| **[Insightly](https://insightly.com)** | Modern CRM and relationship-linking platform mapping multi-entity connections across customers, vendors, partners, and post-sale delivery projects. | **$29/user/month** (Plus, billed annually) | **Free Trial Only:** 14 days on Plus/Professional tiers (no credit card upfront; free plan discontinued). | **~$37M** est. ARR ($38M total VC funding) |
+| **[FreshBooks](https://freshbooks.com)** | Client and vendor management workspace tailored for service businesses to track client contacts, vendor bills, recurring retainers, and payment histories. | **$23/month** (Lite, monthly; ~$20.70/mo annual) | **Free Trial Only:** 30 days full access (no credit card upfront; no permanent free tier). | **$1B+** Series E valuation (private, est. tens of millions ARR) |
 
 
 
